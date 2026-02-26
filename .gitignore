@@ -1,0 +1,44 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.Python
+*.log
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# IDE / OS clutter
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Model weights & checkpoints (keep manual copies outside git)
+*.pt
+runs/
+
+# Data/cache outputs
+outputs/
+ensemble_outputs/
+*.csv
+*.db
+
+# Streamlit/Flask cache
+.streamlit/
+__pycache__/
+
+test/
+train/
+valid/

@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+ultralytics           # or yolov5 wrapper; using ultralytics for YOLOv8/YOLOv5 compatibility
+mediapipe
+numpy
+pillow
+torch                  # appropriate CUDA or CPU build
